@@ -25,7 +25,7 @@ https://twitter.com/asarin/status/1246361427071254529
 * 最低限、実施をできること、ということを目標にしています。
 * 細かい議論はSlackでやってます：
 「[基礎心若手の場](https://join.slack.com/t/kisowakate/shared_invite/zt-4uhx1u5f-VRxOwj~RP1Jgol~v4goskA)」
-
+* Zoomミーティングは多分しません。
 
 # 内容
 
