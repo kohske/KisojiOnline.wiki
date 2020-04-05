@@ -32,7 +32,8 @@ https://twitter.com/asarin/status/1246361427071254529
 * ブラウザで実験できるように。
 * 資料も多少準備
 * 細かい議論はSlackでやってます：
-「[基礎心若手の場](https://join.slack.com/t/kisowakate/shared_invite/zt-4uhx1u5f-VRxOwj~RP1Jgol~v4goskA)」
+「キソジオンライン チャンネル(https://kisowakate.slack.com/archives/C0115G2AL0K)」
+ワークスペースへの参加がまだの方はここに「[基礎心若手の場](https://join.slack.com/t/kisowakate/shared_invite/zt-4uhx1u5f-VRxOwj~RP1Jgol~v4goskA)」
 * Zoomミーティングは多分しません。
 
 # テーマ一覧（暫定）
