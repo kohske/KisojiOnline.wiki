@@ -15,6 +15,10 @@ https://twitter.com/asarin/status/1246361427071254529
 
 という提案が。
 
+細かい議論はSlackでやってます：
+「[基礎心若手の場](https://join.slack.com/t/kisowakate/shared_invite/zt-4uhx1u5f-VRxOwj~RP1Jgol~v4goskA)」
+
+
 # 目的
 
 リモートでの心理学基礎実験演習を可能にするプロジェクト
