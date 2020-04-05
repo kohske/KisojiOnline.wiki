@@ -21,7 +21,7 @@ https://twitter.com/asarin/status/1246361427071254529
 
 リモートでの心理学基礎実験演習を可能にするプロジェクト
 
-* 多面型の水準を完全に満たすことは考えていません。
+* 対面型授業の水準を完全に満たすことは考えていません。
 * 最低限、実施をできること、ということを目標にしています。
 
 # 内容
@@ -39,7 +39,9 @@ https://twitter.com/asarin/status/1246361427071254529
 
 # テーマ一覧（暫定）
 
-* ミュラーリヤー錯視
+[デプロイ先トップページ](https://kohske.github.io/KisojiOnline/) (リポジトリのREADME.mdです）
+
+* ミュラーリヤー錯視 [リポジトリ](https://github.com/kohske/KisojiOnline/tree/master/theme/Muller-lyer) / [デプロイ先](https://kohske.github.io/KisojiOnline/theme/Muller-lyer/index.html)
 * 顔の倒立効果（記憶水準）
 * 視覚探索（結合探索・ポップアウト）
 
