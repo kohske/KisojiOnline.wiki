@@ -50,6 +50,7 @@ https://twitter.com/asarin/status/1246361427071254529
 * ミュラーリヤー錯視 [リポジトリ](https://github.com/kohske/KisojiOnline/tree/master/theme/Muller-lyer) / [デプロイ先](https://kohske.github.io/KisojiOnline/theme/Muller-lyer/index.html)
 * 顔の倒立効果（記憶水準）
 * 視覚探索（結合探索・ポップアウト） [リポジトリ](https://github.com/kohske/KisojiOnline/tree/master/theme/VisualSearch) / [デプロイ先](https://kohske.github.io/KisojiOnline/theme/VisualSearch/index.html)
+* 系列位置効果（無意味つづり） [リポジトリ](https://github.com/kohske/KisojiOnline/blob/master/theme/SerialPositionEffect) / [デプロイ先](https://kohske.github.io/KisojiOnline/theme/SerialPositionEffect/index.html)
 
 # 技術情報（暫定）
 
