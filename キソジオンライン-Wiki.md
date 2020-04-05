@@ -23,9 +23,6 @@ https://twitter.com/asarin/status/1246361427071254529
 
 * 多面型の水準を完全に満たすことは考えていません。
 * 最低限、実施をできること、ということを目標にしています。
-* 細かい議論はSlackでやってます：
-「[基礎心若手の場](https://join.slack.com/t/kisowakate/shared_invite/zt-4uhx1u5f-VRxOwj~RP1Jgol~v4goskA)」
-* Zoomミーティングは多分しません。
 
 # 内容
 
@@ -34,6 +31,9 @@ https://twitter.com/asarin/status/1246361427071254529
 * ３〜４個のテーマを作成
 * ブラウザで実験できるように。
 * 資料も多少準備
+* 細かい議論はSlackでやってます：
+「[基礎心若手の場](https://join.slack.com/t/kisowakate/shared_invite/zt-4uhx1u5f-VRxOwj~RP1Jgol~v4goskA)」
+* Zoomミーティングは多分しません。
 
 # テーマ一覧（暫定）
 
