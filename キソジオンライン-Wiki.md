@@ -58,3 +58,7 @@ https://twitter.com/asarin/status/1246361427071254529
   * 操作方法は簡単ですが、それでもわからない場合が出てくると思います。
   * 仮想データセットをいくつか用意しておいて、授業ではそれを使ってもらう、というのもあり。
 
+* `theme`ディレクトリ内に、各テーマのディレクトリをつくって、説明書＋実験を準備しています。
+* RStudio + Rmarkdownで作ってますが、これは必須ではないです。 https://kunisatolab.github.io/main/how-to-jspsych1.html
+
+
