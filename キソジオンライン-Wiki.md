@@ -47,6 +47,7 @@ https://twitter.com/asarin/status/1246361427071254529
 
 # 技術情報（暫定）
 
+* githubでやってます。開発に参加してくれる人は、アカウント名を教えて下さい。
 * jsPsychをベースにしようと思っています。 https://www.jspsych.org/
 * プラスして、jspsych-psychophysics http://jspsychophysics.hes.kyushu-u.ac.jp/
 * ターゲットはPC上の新しめのブラウザ。
@@ -57,7 +58,6 @@ https://twitter.com/asarin/status/1246361427071254529
   * 授業によっては、この段階で各自に集計処理をさせるというのもあり。
   * 操作方法は簡単ですが、それでもわからない場合が出てくると思います。
   * 仮想データセットをいくつか用意しておいて、授業ではそれを使ってもらう、というのもあり。
-
 * `theme`ディレクトリ内に、各テーマのディレクトリをつくって、説明書＋実験を準備しています。
 * RStudio + Rmarkdownで作ってますが、これは必須ではないです。 https://kunisatolab.github.io/main/how-to-jspsych1.html
 
