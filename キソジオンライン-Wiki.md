@@ -1,27 +1,6 @@
-とりあえず雰囲気を試すには、ウェブサイト
+ここは開発者向けWikiです。
 
-https://kohske.github.io/KisojiOnline/
-
-こちらへどうぞ。
-
-# このプロジェクトは・・・
-
-2020春、新型コロナウィルスの拡大により、大学の対面授業が大変なことになっているのはみなさま御存知の通り。
-この中で、心理学の基礎実験演習的なものはどうするよ？という話が出てきました。
-
-https://twitter.com/asarin/status/1246298433003982850
-
-むかーしjavascript版視覚探索「さださがし」をつくったのを思い出してリプライしたところ、
-
-https://twitter.com/kohske/status/1246328669573808128
-
-「ゲキムズ・・・」という反応とともに、
-
-https://twitter.com/asarin/status/1246361427071254529
-
-という提案が。
-
-
+情報集約しているウェブサイトは https://kohske.github.io/KisojiOnline/ こちらへどうぞ。
 
 # 目的
 
@@ -29,39 +8,34 @@ https://twitter.com/asarin/status/1246361427071254529
 
 * 対面型授業の水準を完全に満たすことは考えていません。
 * 最低限、実施をできること、ということを目標にしています。
+* すでに使えるオンラインリソースもあることがわかってきたので、情報集約の役目も果たしていきたいと思います。
+* 必要なものはつくります。
 
 # 内容
 
-以下の感じで考えています。
-
-* ３〜４個のテーマを作成
-* ブラウザで実験できるように。
-* 資料も多少準備
-* 細かい議論はSlackでやってます：
-「[キソジオンライン チャンネル](https://kisowakate.slack.com/archives/C0115G2AL0K)」
-
-　　　ワークスペースへの参加がまだの方はここに「[基礎心若手の場](https://join.slack.com/t/kisowakate/shared_invite/zt-4uhx1u5f-VRxOwj~RP1Jgol~v4goskA)」
+* 心理学の実験演習で使えるオンライン実験を提供します。
+* ブラウザで実験できるように。可能な場合はスマホ対応もしていきます。
+* 資料も多少準備したいと思いますが、あくまで授業の中の実験部分として用いるものだと思いますので、授業資料自体は担当教員の方がある程度作成したほうがよいのではないかと思います。
+  * ただ、もし提供してもいいよ、という方がいらっしゃったら頂けると嬉しいです。
+* 細かい議論はSlackでやってます：「[キソジオンライン チャンネル](https://kisowakate.slack.com/archives/C0115G2AL0K)」
+  * ワークスペースへの参加がまだの方はここに「[基礎心若手の場](https://join.slack.com/t/kisowakate/shared_invite/zt-4uhx1u5f-VRxOwj~RP1Jgol~v4goskA)」
 * Zoomミーティングは多分しません。
 
 # テーマ一覧（暫定）
 
-[デプロイ先トップページ](https://kohske.github.io/KisojiOnline/) (リポジトリのREADME.mdです）
-
-* ミュラーリヤー錯視 [リポジトリ](https://github.com/kohske/KisojiOnline/tree/master/theme/Muller-lyer) / [デプロイ先](https://kohske.github.io/KisojiOnline/theme/Muller-lyer/index.html)
-* 顔の倒立効果（記憶水準）
-* 視覚探索（結合探索・ポップアウト） [リポジトリ](https://github.com/kohske/KisojiOnline/tree/master/theme/VisualSearch) / [デプロイ先](https://kohske.github.io/KisojiOnline/theme/VisualSearch/index.html)
-* 系列位置効果（無意味つづり） [リポジトリ](https://github.com/kohske/KisojiOnline/blob/master/theme/SerialPositionEffect) / [デプロイ先](https://kohske.github.io/KisojiOnline/theme/SerialPositionEffect/index.html)
+* [デプロイ先トップページ](https://kohske.github.io/KisojiOnline/)：リポジトリのREADME.mdです。利用者向け。
+* [各テーマのディレクトリ](https://github.com/kohske/KisojiOnline/tree/master/theme)：開発者向け。
 
 # 技術情報（暫定）
 
 * githubでやってます。開発に参加してくれる人は、アカウント名を教えて下さい。
-* jsPsychをベースにしようと思っています。 https://www.jspsych.org/
-* プラスして、jspsych-psychophysics http://jspsychophysics.hes.kyushu-u.ac.jp/
+* 独自制作はjsPsychをベースにしようと思っています。 https://www.jspsych.org/
+  * プラスして、jspsych-psychophysics http://jspsychophysics.hes.kyushu-u.ac.jp/ Thanks to 九州大学黒木先生
 * ターゲットはPC上の新しめのブラウザ。
-  * スマホにも拡張簡単なようにキャンバス解像度600x600で作ってます。
+  * スマホにも拡張簡単なようにキャンバス解像度は600x600で作ってます。
   * 反応はキーボードでとってます。スマホ対応にするなら要修正。
 * データは実験終了後に生データをtsvを表示して、エクセルとかにコピペしてもらう形式。
-  * サーバが面倒なのと、学生の目に生データを触れさせる、という教育上の狙いがあります。
+  * サーバ設定が面倒なのと、学生の目に生データを触れさせる、という教育上の狙いがあります。
   * 授業によっては、この段階で各自に集計処理をさせるというのもあり。
   * 操作方法は簡単ですが、それでもわからない場合が出てくると思います。
   * 仮想データセットをいくつか用意しておいて、授業ではそれを使ってもらう、というのもあり。
@@ -85,5 +59,23 @@ https://twitter.com/asarin/status/1246361427071254529
 
 * git/githubの使い方が分かる場合、アカウント情報を送ってください。cloneして、編集して、pushしてもらえばOKです。
 * それ以外の場合は、Issusか、slackか、なんらかの方法で、ドキュメントを送ってもらえると助かります。ワード形式でもいいです。
+
+# 背景
+
+2020春、新型コロナウィルスの拡大により、大学の対面授業が大変なことになっているのはみなさま御存知の通り。
+この中で、心理学の基礎実験演習的なものはどうするよ？という話が出てきました。
+
+https://twitter.com/asarin/status/1246298433003982850
+
+むかーしjavascript版視覚探索「さださがし」をつくったのを思い出してリプライしたところ、
+
+https://twitter.com/kohske/status/1246328669573808128
+
+「ゲキムズ・・・」という反応とともに、
+
+https://twitter.com/asarin/status/1246361427071254529
+
+という提案が。
+
 
 
