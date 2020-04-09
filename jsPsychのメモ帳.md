@@ -23,3 +23,30 @@ https://github.com/kohske/KisojiOnline/blob/master/theme/Muller-lyer/main.js#L17
 しかし、たぶんもうちょっと賢いやり方がある。系列をブロックにしておいて、終了時に`jsPsych.endCurrentTimeline()`ブロック途中で打ち切る方が良さそうです。
 
 https://www.jspsych.org/core_library/jspsych-core/#jspsychendcurrenttimeline
+
+# データに独自の変数を追加したい
+
+試行内の反応に合わせてデータ追加の場合は、`on_finish(data)`のなかで追加するhttps://github.com/kohske/KisojiOnline/blob/master/theme/VisualSearch/main.js#L110-L123
+このあたり。
+
+例えば https://github.com/kohske/KisojiOnline/blob/master/theme/VisualSearch/main.js#L111 では、`rt`（反応時間）は勝手に入るけど、小数点以下が長いので、丸めてます。
+
+試行の定義の方で入れたい場合は、`data`プロパティに突っ込めばいい。
+https://github.com/kohske/KisojiOnline/blob/master/theme/VisualSearch/main.js#L59-L63 ここでは、
+`timeline_variable`の中のハッシュのキーと値（つまり実験条件）を入れてます。
+
+# 不要な試行を外したい
+
+デフォルトでは、すべての試行が記録に残ります。教示の画面とか、ブランク画面とか、固視点画面とかも。
+もっといいやり方があるかもしれませんが、残すべき試行の中で`data: record = 1`とかしておいて、
+実験終了時に`filter()`でそれ以外を外すようにしています。
+
+https://github.com/kohske/KisojiOnline/blob/master/theme/VisualSearch/main.js#L113
+ここは`on_finish()`で入れてますが、試行定義の方で入れたほうがわかりやすい。
+
+https://github.com/kohske/KisojiOnline/blob/master/theme/VisualSearch/main.js#L186
+これでフィルター。
+
+
+
+
