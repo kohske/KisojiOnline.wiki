@@ -47,6 +47,13 @@ https://github.com/kohske/KisojiOnline/blob/master/theme/VisualSearch/main.js#L1
 https://github.com/kohske/KisojiOnline/blob/master/theme/VisualSearch/main.js#L186
 これでフィルター。
 
+# 画像などメディアの先読み
+
+実験のなかで画像など使う場合には、試行ごとに読み込んでいると読み込み遅延が発生するので、先読みしておいたほうがいいです。
+
+`init()`の中で、`preload_*`で、メディアのパスの配列を渡してやればOK。デフォルトだと読み込みプログレスバーが表示されます。
+
+https://www.jspsych.org/overview/media-preloading/#manual-preloading
 
 
 
