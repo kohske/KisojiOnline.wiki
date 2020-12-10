@@ -18,7 +18,7 @@
 * 資料も多少準備したいと思いますが、あくまで授業の中の実験部分として用いるものだと思いますので、授業資料自体は担当教員の方がある程度作成したほうがよいのではないかと思います。
   * ただ、もし提供してもいいよ、という方がいらっしゃったら頂けると嬉しいです。
 * 細かい議論はSlackでやってます：「[キソジオンライン チャンネル](https://kisowakate.slack.com/archives/C0115G2AL0K)」
-  * ワークスペースへの参加がまだの方はここに「[基礎心若手の場](https://join.slack.com/t/kisowakate/shared_invite/zt-4uhx1u5f-VRxOwj~RP1Jgol~v4goskA)」
+  * ワークスペースへの参加がまだの方はここに「[基礎心若手の場](https://docs.google.com/forms/d/e/1FAIpQLScfMN8519Jk9VJgaBi6Uvl19aQPme40S6fUjA8LkSe3v5ENAQ/viewform)」
 * Zoomミーティングは多分しません。
 
 # テーマ一覧（暫定）
